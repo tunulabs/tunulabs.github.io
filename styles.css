@@ -1,0 +1,110 @@
+:root {
+  --accent:#5145d9;
+  --font:Inter,system-ui,sans-serif;
+  --bg:#fcfcfe; --surface:white; --foreground:#181922; --muted:#596073;
+  --line:#e4e5ec; --soft:#eeedff; --green:#087865; --mint:#e1f8f1;
+  scroll-padding-top:130px;
+}
+:root[data-theme=dark] {
+  color-scheme:dark;
+  --accent:#aca5ff; --bg:#101116; --surface:#191a22; --foreground:#f6f6fa;
+  --muted:#b4b7c8; --line:#30323f; --soft:#292746; --green:#73e3c6; --mint:#163430;
+}
+* {box-sizing:border-box}
+body {margin:0;font:400 1rem/1.6 var(--font);color:var(--foreground);background:var(--bg)}
+.wrap {width:min(90%,1060px);margin:auto}
+header {position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:1}
+.bar,nav,.tools:not([hidden]),.row,.actions,ul {display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar,.row,nav {justify-content:space-between}
+.bar {padding:9px 0;gap:4px}
+nav {order:3;width:100%;font-size:.85rem;color:var(--muted);gap:6px}
+a,button,small,.icon {display:inline-flex;align-items:center;justify-content:center;gap:8px}
+a,button {min-height:42px;color:inherit;font-weight:500;text-decoration:none;transition:color .2s,background .2s,transform .2s}
+a:hover,button:hover,svg,em,html[lang=en] b:first-child,html[lang=vi] b:last-child {color:var(--accent)}
+:focus-visible {outline:3px solid var(--accent);outline-offset:3px}
+.logo {font-size:1.28rem;font-weight:700;letter-spacing:-.05em}
+svg {width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.logo svg {width:30px;height:30px}
+button {background:none;border:0;font:600 .82rem var(--font);color:var(--muted);padding:0;cursor:pointer}
+#theme {width:42px;border-radius:50%;border:1px solid var(--line)}
+#theme svg {width:19px;color:inherit}
+[data-theme=light] #theme svg:last-child,[data-theme=dark] #theme svg:first-child {display:none}
+.hero {text-align:center;padding:clamp(60px,8vw,105px) 0;background:radial-gradient(ellipse closest-side,var(--soft),transparent)}
+small {border-radius:40px;padding:5px 11px;font-size:.75rem;font-weight:600;background:var(--soft);color:var(--accent)}
+small:before {content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+h1,h2,h3 {line-height:1.2;letter-spacing:-.04em;margin:0;text-wrap:balance}
+h1 {font-size:clamp(2.35rem,5.5vw,4.6rem);line-height:1.09;letter-spacing:-.055em;margin:24px auto;max-width:850px}
+em {font-style:normal}
+p {color:var(--muted);margin:10px 0 0}
+.hero p {max-width:600px;margin:auto;font-size:clamp(1rem,1.55vw,1.17rem);text-wrap:pretty}
+.actions {justify-content:center;margin-top:30px}
+.actions a {padding:13px clamp(12px,2vw,23px);border:1px solid var(--line);background:var(--surface);font-size:.92rem;border-radius:11px;font-weight:600}
+.actions .primary {background:#5145d9;color:white;border-color:transparent;box-shadow:0 4px 10px #5145d929}
+.primary svg {color:inherit;width:17px;height:17px}
+.actions a:hover {transform:translateY(-2px)}
+h2 {font-size:clamp(1.55rem,3vw,2rem);margin-bottom:24px}
+section:not(.hero) {margin-bottom:72px}
+.grid {display:grid;gap:20px}
+article,.panel {border-radius:19px;border:1px solid var(--line);background:var(--surface);padding:clamp(20px,2.5vw,30px);box-shadow:0 4px 16px #15164004}
+.app {display:flex;flex-direction:column}
+.app small {color:var(--green);background:var(--mint)}
+.icon {background:var(--soft);width:58px;height:58px;border-radius:16px}
+.icon svg {width:30px;height:30px}
+.app:nth-child(2) .icon {color:var(--green);background:var(--mint)}
+.icon svg {color:inherit}
+.app:first-child .icon {color:var(--accent)}
+h3 {font-size:1.16rem;margin-top:16px}
+.app h3 {font-size:1.45rem;margin-top:24px}
+ul {padding:24px 0 0;margin:auto 0 0;list-style:none;gap:8px}
+li {font-size:.78rem;padding:4px 10px;background:var(--bg);border:1px solid var(--line);color:var(--muted);border-radius:8px}
+.panel a,.policy a {color:var(--accent);overflow-wrap:anywhere}
+.panel a:hover,.policy a:hover {text-decoration:underline}
+footer {padding:24px 0;border-top:1px solid var(--line);font-size:.87rem;color:var(--muted)}
+.policy {max-width:700px;padding:52px 0 80px}
+.policy h1 {font-size:clamp(2rem,5vw,3rem)}
+.policy h2 {margin:36px 0 12px;font-size:1.35rem}
+.policy p a {display:inline}
+@media(min-width:760px){
+  .bar {padding:14px 0}
+  nav {order:0;width:auto;gap:clamp(16px,3vw,36px);font-size:.92rem}
+  .grid {grid-auto-flow:column;grid-auto-columns:1fr}
+  :root {scroll-padding-top:96px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+* { --scrollbar-thumb: transparent; }
+*:hover { --scrollbar-thumb: color-mix(in srgb, var(--foreground) 16%, transparent); }
+.is-scrolling { --scrollbar-thumb: color-mix(in srgb, var(--foreground) 28%, transparent); }
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: color-mix(in srgb, var(--foreground) 40%, transparent); }
+
+/* Firefox. ⚠️ PHẢI nằm trong @supports: từ Chrome 121, phần tử có
+   scrollbar-width/scrollbar-color là Chrome BỎ QUA toàn bộ ::-webkit-scrollbar
+   và vẽ thanh "thin" gốc ~8-11px chiếm chỗ. Để trần thì bản 4px ở trên chỉ còn
+   chạy trên Safari. */
+@supports not selector(::-webkit-scrollbar) {
+  * { scrollbar-width: thin; scrollbar-color: transparent transparent; }
+  *:hover { scrollbar-color: color-mix(in srgb, var(--foreground) 18%, transparent) transparent; }
+  .is-scrolling { scrollbar-color: color-mix(in srgb, var(--foreground) 28%, transparent) transparent; }
+}
+/* ===================================================== */
+
+/* Ẩn HẲN, không bao giờ hiện: chỉ cho hàng chip / tab cuộn ngang, nơi thanh
+   cuộn dưới đáy hàng trông như lỗi. Máy có chuột thì hàng đó phải có nút mũi
+   tên hai đầu (responsive.md, sau R10). Vùng cuộn dọc (sidebar, danh sách, modal)
+   thì KHÔNG dùng, để thanh tự ẩn ở trên lo. */
+.scrollbar-clean {
+  scrollbar-width: none;
+}
+.scrollbar-clean::-webkit-scrollbar {
+  display: none;
+}
+
+/* Chữ mảnh và sạch hơn. Một dòng, đặt một lần cho cả trang. Xem luật T1. */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
