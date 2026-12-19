@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <title>Tunu Labs Background — Indigo Gradient 1920x1080</title>
+  <defs>
+    <linearGradient id="bgIG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6053EE"/>
+      <stop offset="50%" stop-color="#5145D9"/>
+      <stop offset="100%" stop-color="#271F7A"/>
+    </linearGradient>
+    <radialGradient id="bgIGGlow" cx="75%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#73E3C6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#5145D9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="bgIGDots" width="48" height="48" patternUnits="userSpaceOnUse">
+    <circle cx="24" cy="24" r="1.4" fill="#FFFFFF" fill-opacity="0.1"/>
+  </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bgIG)"/>
+  <rect width="1920" height="1080" fill="url(#bgIGGlow)"/>
+  <rect width="1920" height="1080" fill="url(#bgIGDots)"/>
+  <g opacity="0.08">
+    <path transform="translate(1180 130) scale(36)" fill="#FFFFFF" fill-opacity="1" d="M4 4H16L15 7H4ZM7 9H10.5L15.8 15.1L17 4H20L18.3 20H15.3L9.5 13.3L8.7 20H5.6Z"/>
+  </g>
+</svg>

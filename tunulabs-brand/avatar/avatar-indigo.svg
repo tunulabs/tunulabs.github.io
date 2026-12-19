@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Tunu Labs Avatar — Indigo</title>
+  <defs>
+    <linearGradient id="avIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6559F5"/>
+      <stop offset="55%" stop-color="#5145D9"/>
+      <stop offset="100%" stop-color="#372CA8"/>
+    </linearGradient>
+    <radialGradient id="avGlow" cx="30%" cy="22%" r="70%">
+      <stop offset="0%" stop-color="#C8C3FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#5145D9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="avDots" width="44" height="44" patternUnits="userSpaceOnUse">
+    <circle cx="22" cy="22" r="1.8" fill="#FFFFFF" fill-opacity="0.09"/>
+  </pattern>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#avIndigo)"/>
+  <rect width="1024" height="1024" fill="url(#avGlow)"/>
+  <rect width="1024" height="1024" fill="url(#avDots)"/>
+  <circle cx="512" cy="512" r="420" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+  <path transform="translate(176 176) scale(28)" fill="#FFFFFF" fill-opacity="1" d="M4 4H16L15 7H4ZM7 9H10.5L15.8 15.1L17 4H20L18.3 20H15.3L9.5 13.3L8.7 20H5.6Z"/>
+</svg>

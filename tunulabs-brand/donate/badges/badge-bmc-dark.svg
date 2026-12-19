@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 222 48" width="222" height="48">
+  <rect x="0.75" y="0.75" width="220.5" height="46.5" rx="12" fill="#191A22" stroke="#30323F" stroke-width="1.5"/>
+  <g transform="translate(16 12)"><path d="M4 6h12v7a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V6Z" fill="none" stroke="#ACA5FF" stroke-width="2" stroke-linejoin="round"/><path d="M16 8h2a2.5 2.5 0 0 1 0 5h-2" fill="none" stroke="#ACA5FF" stroke-width="2" stroke-linecap="round"/><path d="M8 2.5c0 1 .8 1.5.8 2.2M12 2.5c0 1 .8 1.5.8 2.2" fill="none" stroke="#ACA5FF" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="50" y="30" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="600" letter-spacing="-0.01em" fill="#F6F6FA">Buy me a coffee</text>
+</svg>

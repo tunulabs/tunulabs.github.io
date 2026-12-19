@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 48" width="230" height="48">
+  <rect x="0.75" y="0.75" width="228.5" height="46.5" rx="12" fill="#5145D9" stroke="#5145D9" stroke-width="1.5"/>
+  <g transform="translate(16 12)"><path fill="#FFFFFF" d="M4 4H16L15 7H4ZM7 9H10.5L15.8 15.1L17 4H20L18.3 20H15.3L9.5 13.3L8.7 20H5.6Z"/></g>
+  <text x="50" y="30" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="600" letter-spacing="-0.01em" fill="#FFFFFF">Support Tunu Labs</text>
+</svg>

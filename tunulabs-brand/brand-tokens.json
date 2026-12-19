@@ -1,0 +1,81 @@
+{
+  "brand": {
+    "name": "Tunu Labs",
+    "shortName": "TN",
+    "tagline": {
+      "en": "Simple, thoughtful apps for everyday life.",
+      "vi": "Ứng dụng đơn giản, tinh tế cho mỗi ngày."
+    },
+    "descriptor": {
+      "en": "Independent Android & Web Studio",
+      "vi": "Studio Android & Web độc lập"
+    },
+    "pillars": [
+      "Offline-First & Fast",
+      "Privacy by Default",
+      "Calm Interface"
+    ],
+    "website": "https://tunulabs.github.io/",
+    "github": "https://github.com/tunulabs",
+    "email": "tunulabs@gmail.com"
+  },
+  "colors": {
+    "light": {
+      "accent": "#5145D9",
+      "accentHover": "#4338CA",
+      "soft": "#EEEDFF",
+      "bg": "#FCFCFE",
+      "surface": "#FFFFFF",
+      "foreground": "#181922",
+      "muted": "#596073",
+      "line": "#E4E5EC",
+      "green": "#087865",
+      "mint": "#E1F8F1"
+    },
+    "dark": {
+      "accent": "#ACA5FF",
+      "accentDeep": "#5145D9",
+      "soft": "#292746",
+      "bg": "#101116",
+      "surface": "#191A22",
+      "foreground": "#F6F6FA",
+      "muted": "#B4B7C8",
+      "line": "#30323F",
+      "green": "#73E3C6",
+      "mint": "#163430"
+    }
+  },
+  "typography": {
+    "primary": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif",
+    "weights": [400, 500, 600, 700, 800],
+    "displayTracking": "-0.045em"
+  },
+  "platforms": {
+    "buymeacoffee": {
+      "themeColor": "#5145D9",
+      "cover": { "width": 1600, "height": 400 },
+      "avatar": { "width": 512, "height": 512 },
+      "supportCard": { "width": 1200, "height": 630 }
+    },
+    "kofi": {
+      "brandColor": "#5145D9",
+      "cover": { "width": 1200, "height": 300 },
+      "avatar": { "width": 512, "height": 512 },
+      "postCover": { "width": 1200, "height": 675 }
+    },
+    "paypal": {
+      "brandColor": "#5145D9",
+      "headerBanner": { "width": 1500, "height": 300 },
+      "checkoutLogo": { "width": 380, "height": 120 },
+      "avatar": { "width": 512, "height": 512 }
+    },
+    "social": {
+      "ogImage": { "width": 1200, "height": 630 },
+      "githubPreview": { "width": 1280, "height": 640 },
+      "banner3x1": { "width": 1500, "height": 500 }
+    },
+    "backgrounds": {
+      "hd": { "width": 1920, "height": 1080 }
+    }
+  }
+}

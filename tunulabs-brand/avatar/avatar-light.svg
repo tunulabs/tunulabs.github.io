@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Tunu Labs Avatar — Light</title>
+  <defs>
+    <radialGradient id="avLightGlow" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#EEEDFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FCFCFE" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="avLightDots" width="44" height="44" patternUnits="userSpaceOnUse">
+    <circle cx="22" cy="22" r="1.6" fill="#5145D9" fill-opacity="0.08"/>
+  </pattern>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#avLightGlow)"/>
+  <rect width="1024" height="1024" fill="url(#avLightDots)"/>
+  <circle cx="512" cy="512" r="380" fill="#FFFFFF" stroke="#E4E5EC" stroke-width="3"/>
+  <path transform="translate(176 176) scale(28)" fill="#5145D9" fill-opacity="1" d="M4 4H16L15 7H4ZM7 9H10.5L15.8 15.1L17 4H20L18.3 20H15.3L9.5 13.3L8.7 20H5.6Z"/>
+</svg>

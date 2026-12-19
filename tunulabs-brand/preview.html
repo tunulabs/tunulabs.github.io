@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tunu Labs — Brand Kit Preview</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+  :root {
+    --bg: #101116; --surface: #191A22; --fg: #F6F6FA; --muted: #B4B7C8;
+    --line: #30323F; --accent: #ACA5FF; --indigo: #5145D9;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 400 15px/1.6 Inter, system-ui, sans-serif; background: var(--bg); color: var(--fg); padding: 40px 24px 80px; }
+  .wrap { max-width: 1180px; margin: auto; }
+  header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--line); margin-bottom: 40px; }
+  h1 { font-size: 28px; margin: 0; letter-spacing: -0.03em; }
+  h2 { font-size: 20px; margin: 48px 0 16px; letter-spacing: -0.02em; color: var(--accent); }
+  p.lead { margin: 6px 0 0; color: var(--muted); }
+  .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .grid-2 { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+  .stage { padding: 20px; display: flex; align-items: center; justify-content: center; min-height: 120px; background: #14151C; }
+  .stage.light { background: #F4F5FA; }
+  .stage.full { padding: 0; }
+  .stage img { max-width: 100%; height: auto; display: block; }
+  .stage.avatar img { width: 140px; height: 140px; border-radius: 50%; }
+  .meta { padding: 12px 16px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted); }
+  .meta strong { color: var(--fg); font-weight: 600; }
+  .badges { display: flex; flex-wrap: wrap; gap: 12px; padding: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
+  .swatches { display: flex; flex-wrap: wrap; gap: 12px; }
+  .swatch { width: 140px; border-radius: 12px; border: 1px solid var(--line); overflow: hidden; background: var(--surface); }
+  .swatch .c { height: 56px; }
+  .swatch .t { padding: 8px 10px; font-size: 12px; }
+  .swatch .t b { display: block; color: var(--fg); }
+  .swatch .t span { color: var(--muted); font-family: ui-monospace, monospace; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <img src="logo/logo-dark.svg" alt="Tunu Labs" height="36">
+      <p class="lead">Brand Kit Preview — Logos, Avatars, Buy Me a Coffee, Ko-fi, PayPal, Covers &amp; Backgrounds</p>
+    </div>
+    <div style="font-size:13px;color:var(--muted)">Primary Accent: <code style="color:var(--accent)">#5145D9</code> · Dark Accent: <code style="color:var(--accent)">#ACA5FF</code></div>
+  </header>
+
+  <h2>Color Palette</h2>
+  <div class="swatches">
+    <div class="swatch"><div class="c" style="background:#5145D9"></div><div class="t"><b>Indigo Accent</b><span>#5145D9</span></div></div>
+    <div class="swatch"><div class="c" style="background:#ACA5FF"></div><div class="t"><b>Dark Lavender</b><span>#ACA5FF</span></div></div>
+    <div class="swatch"><div class="c" style="background:#EEEDFF"></div><div class="t"><b>Soft Tint</b><span>#EEEDFF</span></div></div>
+    <div class="swatch"><div class="c" style="background:#087865"></div><div class="t"><b>Mint Green</b><span>#087865</span></div></div>
+    <div class="swatch"><div class="c" style="background:#73E3C6"></div><div class="t"><b>Dark Mint</b><span>#73E3C6</span></div></div>
+    <div class="swatch"><div class="c" style="background:#101116"></div><div class="t"><b>Dark Canvas</b><span>#101116</span></div></div>
+    <div class="swatch"><div class="c" style="background:#FCFCFE"></div><div class="t"><b>Light Canvas</b><span>#FCFCFE</span></div></div>
+  </div>
+
+  <h2>Buy Me a Coffee (1600×400 Cover · 1200×630 Card · 512×512 Avatar)</h2>
+  <div class="grid-2">
+    <div class="card"><div class="stage full"><img src="donate/buymeacoffee/bmc-cover-dark.png" alt="BMC Cover Dark"></div><div class="meta"><strong>bmc-cover-dark.png</strong><span>1600 × 400</span></div></div>
+    <div class="card"><div class="stage full"><img src="donate/buymeacoffee/bmc-cover-light.png" alt="BMC Cover Light"></div><div class="meta"><strong>bmc-cover-light.png</strong><span>1600 × 400</span></div></div>
+    <div class="card"><div class="stage full"><img src="donate/buymeacoffee/bmc-support-card.png" alt="BMC Support Card"></div><div class="meta"><strong>bmc-support-card.png</strong><span>1200 × 630</span></div></div>
+  </div>
+
+  <h2>Ko-fi (1200×300 Cover · 1200×675 Post Cover · 512×512 Avatar)</h2>
+  <div class="grid-2">
+    <div class="card"><div class="stage full"><img src="donate/kofi/kofi-cover-dark.png" alt="Ko-fi Cover Dark"></div><div class="meta"><strong>kofi-cover-dark.png</strong><span>1200 × 300</span></div></div>
+    <div class="card"><div class="stage full"><img src="donate/kofi/kofi-cover-light.png" alt="Ko-fi Cover Light"></div><div class="meta"><strong>kofi-cover-light.png</strong><span>1200 × 300</span></div></div>
+    <div class="card"><div class="stage full"><img src="donate/kofi/kofi-post-cover.png" alt="Ko-fi Post Cover"></div><div class="meta"><strong>kofi-post-cover.png</strong><span>1200 × 675</span></div></div>
+  </div>
+
+  <h2>PayPal (1500×300 Donate Header · 380×120 Checkout Logo · 512×512 Avatar)</h2>
+  <div class="grid-2">
+    <div class="card"><div class="stage full"><img src="donate/paypal/paypal-header-light.png" alt="PayPal Header Light"></div><div class="meta"><strong>paypal-header-light.png</strong><span>1500 × 300</span></div></div>
+    <div class="card"><div class="stage full"><img src="donate/paypal/paypal-header-dark.png" alt="PayPal Header Dark"></div><div class="meta"><strong>paypal-header-dark.png</strong><span>1500 × 300</span></div></div>
+    <div class="card"><div class="stage light"><img src="donate/paypal/paypal-logo-380x120.png" alt="PayPal Checkout Logo" style="max-width:260px"></div><div class="meta"><strong>paypal-logo-380x120.png</strong><span>380 × 120</span></div></div>
+  </div>
+
+  <h2>Donate Badges (SVG — Ready for Website &amp; GitHub README)</h2>
+  <div class="badges">
+    <img src="donate/badges/badge-bmc-dark.svg" alt="BMC Dark">
+    <img src="donate/badges/badge-kofi-dark.svg" alt="Ko-fi Dark">
+    <img src="donate/badges/badge-paypal-dark.svg" alt="PayPal Dark">
+    <img src="donate/badges/badge-bmc-light.svg" alt="BMC Light">
+    <img src="donate/badges/badge-kofi-light.svg" alt="Ko-fi Light">
+    <img src="donate/badges/badge-paypal-light.svg" alt="PayPal Light">
+    <img src="donate/badges/badge-bmc-indigo.svg" alt="BMC Indigo">
+    <img src="donate/badges/badge-kofi-indigo.svg" alt="Ko-fi Indigo">
+    <img src="donate/badges/badge-paypal-indigo.svg" alt="PayPal Indigo">
+    <img src="donate/badges/badge-support-tunulabs.svg" alt="Support Tunu Labs">
+  </div>
+
+  <h2>Logos &amp; Circle-Safe Avatars</h2>
+  <div class="grid">
+    <div class="card"><div class="stage"><img src="logo/logo-dark.png" alt="Logo Dark" style="max-height:56px"></div><div class="meta"><strong>logo-dark.png</strong><span>1120 × 256</span></div></div>
+    <div class="card"><div class="stage light"><img src="logo/logo-light.png" alt="Logo Light" style="max-height:56px"></div><div class="meta"><strong>logo-light.png</strong><span>1120 × 256</span></div></div>
+    <div class="card"><div class="stage"><img src="logo/mark-tile-512.png" alt="Mark Tile" style="width:96px;height:96px"></div><div class="meta"><strong>mark-tile-512.png</strong><span>512 × 512</span></div></div>
+    <div class="card"><div class="stage avatar"><img src="avatar/avatar-indigo-1024.png" alt="Avatar Indigo"></div><div class="meta"><strong>avatar-indigo-1024.png</strong><span>1024 × 1024</span></div></div>
+    <div class="card"><div class="stage avatar"><img src="avatar/avatar-dark-1024.png" alt="Avatar Dark"></div><div class="meta"><strong>avatar-dark-1024.png</strong><span>1024 × 1024</span></div></div>
+    <div class="card"><div class="stage avatar light"><img src="avatar/avatar-light-1024.png" alt="Avatar Light"></div><div class="meta"><strong>avatar-light-1024.png</strong><span>1024 × 1024</span></div></div>
+  </div>
+
+  <h2>Social Covers &amp; Open Graph</h2>
+  <div class="grid-2">
+    <div class="card"><div class="stage full"><img src="covers/og-image-dark.png" alt="OG Dark"></div><div class="meta"><strong>og-image-dark.png</strong><span>1200 × 630</span></div></div>
+    <div class="card"><div class="stage full"><img src="covers/og-image-light.png" alt="OG Light"></div><div class="meta"><strong>og-image-light.png</strong><span>1200 × 630</span></div></div>
+    <div class="card"><div class="stage full"><img src="covers/github-social-preview.png" alt="GitHub Preview"></div><div class="meta"><strong>github-social-preview.png</strong><span>1280 × 640</span></div></div>
+    <div class="card"><div class="stage full"><img src="covers/social-cover-1500x500-dark.png" alt="Social Cover Dark"></div><div class="meta"><strong>social-cover-1500x500-dark.png</strong><span>1500 × 500</span></div></div>
+  </div>
+
+  <h2>Backgrounds (1920×1080 HD)</h2>
+  <div class="grid">
+    <div class="card"><div class="stage full"><img src="backgrounds/bg-dark-1920x1080.png" alt="BG Dark"></div><div class="meta"><strong>bg-dark-1920x1080.png</strong><span>1920 × 1080</span></div></div>
+    <div class="card"><div class="stage full"><img src="backgrounds/bg-light-1920x1080.png" alt="BG Light"></div><div class="meta"><strong>bg-light-1920x1080.png</strong><span>1920 × 1080</span></div></div>
+    <div class="card"><div class="stage full"><img src="backgrounds/bg-indigo-gradient-1920x1080.png" alt="BG Indigo"></div><div class="meta"><strong>bg-indigo-gradient-1920x1080.png</strong><span>1920 × 1080</span></div></div>
+  </div>
+</div>
+</body>
+</html>

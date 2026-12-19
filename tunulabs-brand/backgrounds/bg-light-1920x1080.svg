@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <title>Tunu Labs Background — Light 1920x1080</title>
+  <defs>
+    <radialGradient id="bgL1" cx="25%" cy="22%" r="58%">
+      <stop offset="0%" stop-color="#EEEDFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FCFCFE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgL2" cx="82%" cy="80%" r="48%">
+      <stop offset="0%" stop-color="#E1F8F1" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FCFCFE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="bgLDots" width="48" height="48" patternUnits="userSpaceOnUse">
+    <circle cx="24" cy="24" r="1.4" fill="#5145D9" fill-opacity="0.11"/>
+  </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="#FCFCFE"/>
+  <rect width="1920" height="1080" fill="url(#bgL1)"/>
+  <rect width="1920" height="1080" fill="url(#bgL2)"/>
+  <rect width="1920" height="1080" fill="url(#bgLDots)"/>
+  <g opacity="0.055">
+    <path transform="translate(1180 130) scale(36)" fill="#5145D9" fill-opacity="1" d="M4 4H16L15 7H4ZM7 9H10.5L15.8 15.1L17 4H20L18.3 20H15.3L9.5 13.3L8.7 20H5.6Z"/>
+  </g>
+</svg>
