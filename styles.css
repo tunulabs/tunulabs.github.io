@@ -22,9 +22,6 @@ a,button,small,.icon {display:inline-flex;align-items:center;justify-content:cen
 a,button {min-height:42px;color:inherit;font-weight:500;text-decoration:none;transition:color .2s,background .2s,transform .2s}
 a:hover,button:hover,svg,em,html[lang=en] b:first-child,html[lang=vi] b:last-child {color:var(--accent)}
 :focus-visible {outline:3px solid var(--accent);outline-offset:3px}
-.logo img:last-child {display:none}
-[data-theme=dark] .logo img:first-child {display:none}
-[data-theme=dark] .logo img:last-child {display:block}
 svg {width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 button {background:none;border:0;font:600 .82rem var(--font);color:var(--muted);padding:0;cursor:pointer}
 #theme {width:42px;border-radius:50%;border:1px solid var(--line)}
