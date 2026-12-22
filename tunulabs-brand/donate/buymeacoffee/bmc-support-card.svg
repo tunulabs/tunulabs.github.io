@@ -49,7 +49,7 @@
 
     <!-- Description -->
     <text x="0" y="308" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="400" fill="#B4B7C8">Every coffee helps Tunu Labs keep building offline-first,</text>
-    <text x="0" y="338" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="400" fill="#B4B7C8">privacy-friendly Android & Web utilities with zero clutter.</text>
+    <text x="0" y="338" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="400" fill="#B4B7C8">privacy-friendly Android &amp; Web utilities with zero clutter.</text>
 
     <!-- CTA Pill -->
     <g transform="translate(0 384)">

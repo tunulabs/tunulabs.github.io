@@ -24,7 +24,7 @@
   <rect x="0" y="0" width="1600" height="4" fill="#5145D9"/>
 
   <!-- Eyebrow -->
-  <text x="800" y="52" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="0.08em" fill="#ACA5FF">INDEPENDENT ANDROID & WEB STUDIO</text>
+  <text x="800" y="52" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="0.08em" fill="#ACA5FF">INDEPENDENT ANDROID &amp; WEB STUDIO</text>
 
   <!-- Official Logo -->
   <g transform="translate(598.4 90) scale(0.72)">

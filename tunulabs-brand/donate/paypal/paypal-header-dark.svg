@@ -33,7 +33,7 @@
   </g>
 
   <!-- Tagline -->
-  <text x="750" y="168" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="500" letter-spacing="-0.015em" fill="#B4B7C8">Simple, thoughtful, offline-first Android & Web apps — thank you for your support.</text>
+  <text x="750" y="168" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="500" letter-spacing="-0.015em" fill="#B4B7C8">Simple, thoughtful, offline-first Android &amp; Web apps — thank you for your support.</text>
 
   <!-- Feature Pills -->
   <g transform="translate(525 192)"><g transform="translate(0 0)">

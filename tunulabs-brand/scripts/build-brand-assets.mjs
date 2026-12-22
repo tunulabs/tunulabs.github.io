@@ -44,7 +44,8 @@ const C = {
 function writeSvg(relPath, svg) {
   const full = path.join(ROOT, relPath);
   fs.mkdirSync(path.dirname(full), { recursive: true });
-  fs.writeFileSync(full, svg.trim() + '\n', 'utf8');
+  const safeSvg = svg.trim().replace(/&(?!amp;|lt;|gt;|quot;|apos;|#)/g, '&amp;');
+  fs.writeFileSync(full, safeSvg + '\n', 'utf8');
   console.log('✓', relPath);
 }
 
