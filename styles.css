@@ -48,7 +48,7 @@ article,.panel {border-radius:19px;border:1px solid var(--line);background:var(-
 .app small {color:var(--green);background:var(--mint)}
 .icon {background:var(--soft);width:58px;height:58px;border-radius:16px}
 .icon svg {width:30px;height:30px}
-.app:nth-child(2) .icon {color:var(--green);background:var(--mint)}
+.app:last-child .icon {color:var(--green);background:var(--mint)}
 .icon svg {color:inherit}
 .app:first-child .icon {color:var(--accent)}
 h3 {font-size:1.16rem;margin-top:16px}
